@@ -1,0 +1,25 @@
+{
+  "beta": "1.4.6",
+  "base": "1.4.5",
+  "brand": "TEE TO PINT",
+  "sha256": "0dd0f3a273cebc04242716299fd98fd871a7ee3768877bdfe35dea59a55bc8a8",
+  "bytes": 14182330,
+  "checks": {
+    "syntax": true,
+    "existing_data_preserved": true,
+    "clean_user": true,
+    "tournament_scoring_and_permissions": true,
+    "code_cross_organizer": true,
+    "automatic_inbox": true,
+    "ui_home_play_conditions": true
+  },
+  "pending": [
+    "email provider and sender verification",
+    "email OTP authentication and recovery",
+    "global lookup by email or licence",
+    "real iPhone and Android field test",
+    "WebGL map QA unavailable in review browser",
+    "league development"
+  ],
+  "data_schema_app_identifier": "GolfGPS (retained for backup compatibility)"
+}
