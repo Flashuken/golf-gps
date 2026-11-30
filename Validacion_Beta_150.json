@@ -1,0 +1,77 @@
+{
+  "beta": 150,
+  "version": "1.5.0",
+  "base": 149,
+  "date": "2026-11-30",
+  "syntax": "32 scripts passed",
+  "gps": {
+    "passed": [
+      "No request on load or visibility; direct tap acquires once, then starts tracking",
+      "Denied → close → no repeated notice → explicit retry succeeds",
+      "Stale acquisition/tracking callbacks ignored",
+      "Tracking updates GPS without recentering every fix; button recenters",
+      "Tracking timeout preserves last fix, clears watch, supports a fresh tap",
+      "Watchdog releases stalled acquisition; late fix ignored; overview remains tee–green",
+      "Error auto-dismisses after 14 seconds; insecure contexts do not request location",
+      "Invalid coordinates never activate GPS"
+    ],
+    "physicalIPhoneVerified": false
+  },
+  "map": {
+    "passed": [
+      "Lay Up drag updates coordinates and redraws during drag",
+      "External elevation requested once on drop, never per pixel",
+      "Drag preserves camera zoom/bearing",
+      "Last elevation held while awaiting refreshed terrain",
+      "Green target: GPS boundary values plus actual ellipse extremes",
+      "Green boundary supplements hidden outside contour",
+      "Carry extremes respond to selected flight conditions"
+    ],
+    "physicalGPSVerified": false
+  },
+  "ui": {
+    "browser": "Chrome",
+    "viewport": "390x844 iframe",
+    "competitionSteps": {
+      "data": [
+        390,
+        390
+      ],
+      "mode": [
+        375,
+        375
+      ],
+      "teams": [
+        375,
+        375
+      ],
+      "players": [
+        375,
+        375
+      ],
+      "review": [
+        375,
+        375
+      ]
+    },
+    "profile": [
+      375,
+      375
+    ],
+    "interpretation": "clientWidth == scrollWidth; no horizontal overflow",
+    "realIOSVerified": false
+  },
+  "preserved": [
+    "Server APIs byte-identical",
+    "Existing local storage keys and data",
+    "All approved photos, icons, compact HUD",
+    "Manifest, service worker and course library byte-identical"
+  ],
+  "limitations": [
+    "Real iPhone installed web app GPS needs Carlos testing",
+    "Map WebGL unavailable in cloud QA",
+    "Login postponed by Carlos; no Firebase or DNS changes",
+    "RFEG name search remains pending integration verification"
+  ],
+  "clientSha256": "33b517e624d11dd949d0edb789758ec03e202518b42b10d77e05d6f6b4701547"
+}
