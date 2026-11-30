@@ -1,0 +1,55 @@
+{
+  "beta": 149,
+  "version": "1.4.9",
+  "baseline": 148,
+  "date": "2026-11-30",
+  "inlineScriptsParse": true,
+  "layoutStylesAfterLegacyRules": true,
+  "serverAPIsUnchanged": true,
+  "behaviorTests": {
+    "passed": [
+      "Lay Up drag updates coordinates and redraws during drag",
+      "External elevation requested once on drop, never per pixel",
+      "Drag preserves camera zoom/bearing",
+      "Last elevation held while awaiting refreshed terrain",
+      "Green target: GPS boundary values plus actual ellipse extremes",
+      "Green boundary supplements hidden outside contour",
+      "Carry extremes respond to selected flight conditions",
+      "GPS tap immediately requests location; failure shows inline retry, no auto help modal",
+      "Stalled GPS request expires; stale result ignored; a fresh retry works"
+    ],
+    "physicalGPSVerified": false
+  },
+  "visualQA": {
+    "homepage": {
+      "390x844": {
+        "scrollHeight": 844,
+        "clientHeight": 844,
+        "cardWidth": 183.5,
+        "outerMargin": 8,
+        "cardBottom": 756,
+        "navTop": 763
+      },
+      "390x667": {
+        "scrollHeight": 667,
+        "clientHeight": 667,
+        "cardBottom": 579,
+        "navTop": 586
+      }
+    },
+    "mapLayoutFixture": {
+      "description": "Production DOM/styles, illustrative values, WebGL unavailable",
+      "sevenButtonsSameSize": true,
+      "buttonSize": 64,
+      "gpsOrder": true,
+      "carryOrder": true,
+      "partialClubCenteredWithGPS": true,
+      "percentBelowClub": true,
+      "buttonBelowPercent": true,
+      "panelContainsButton": true
+    }
+  },
+  "physicalGPSTestPending": true,
+  "iOSPermissionCauseUnconfirmed": true,
+  "sha256": "c526ed7c896d88ba76d029e5fb9127807701628d478f89a6be9bcaa661ed8a8f"
+}
